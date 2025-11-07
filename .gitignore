@@ -1,0 +1,58 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.dist-info/
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Logs / Caches / Coverage
+*.log
+.cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / Packaging
+build/
+dist/
+
+# YOLO / ML Artifacts
+runs/
+outputs/
+checkpoints/
+weights/
+wandb/
+
+# Datasets (optional; comment out if you want to track)
+datasets/
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.torchscript
+
+# Misc
+*.tmp
+*.bak
+
+
